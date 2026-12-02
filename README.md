@@ -3,12 +3,12 @@ AI Resume Analyzer
 A Flask web app that compares your resume with a job description and gives a match score, showing which skills you already have and which are missing. It helps you improve your resume for a specific job.
 
 Features
-📤 Upload your resume as a PDF
-📋 Paste a job description
-📊 Get a match score between your resume and the job
-✅ See matching skills found in both
-❌ See missing skills to add or learn
-🔒 Runs locally, with no paid APIs
+ Upload your resume as a PDF
+ Paste a job description
+ Get a match score between your resume and the job
+ See matching skills found in both
+ See missing skills to add or learn
+ Runs locally, with no paid APIs
 Tech Stack
 
 Python · Flask · NLP · scikit-learn (TF-IDF, cosine similarity) · pdfplumber · HTML/CSS
